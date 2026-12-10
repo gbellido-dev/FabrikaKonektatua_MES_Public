@@ -21,7 +21,6 @@
 // REGLAS PROPIAS DE ESTA TABLA
 //   - No se puede borrar una zona con equipos: comprobarlo con uso_zonas() y avisar.
 //   - Al editar, mostrar cuántos equipos tiene la zona.
-//   - Ampliación (tabla sencilla): búsqueda, ordenar por columna, paginación y exportar a CSV.
 //
 // REQUISITOS COMUNES (ver README): consultas preparadas, escape con e(),
 // validación en el servidor, modificaciones solo por POST, confirmación
@@ -84,7 +83,6 @@ render_header('datos', 'Zonas');
   <ul class="spec">
     <li>No se puede borrar una zona con equipos: comprobarlo con uso_zonas() y avisar.</li>
     <li>Al editar, mostrar cuántos equipos tiene la zona.</li>
-    <li>Ampliación (tabla sencilla): búsqueda, ordenar por columna, paginación y exportar a CSV.</li>
   </ul>
 </div>
 </div>

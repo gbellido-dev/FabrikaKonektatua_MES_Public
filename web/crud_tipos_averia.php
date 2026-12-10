@@ -20,7 +20,6 @@
 //
 // REGLAS PROPIAS DE ESTA TABLA
 //   - No se puede borrar un tipo usado por averías: comprobarlo con uso_tipos_averia() y avisar.
-//   - Ampliación (tabla sencilla): búsqueda, ordenar por columna, paginación y exportar a CSV.
 //
 // REQUISITOS COMUNES (ver README): consultas preparadas, escape con e(),
 // validación en el servidor, modificaciones solo por POST, confirmación
@@ -82,7 +81,6 @@ render_header('datos', 'Tipos de avería');
 <div class="card"><h3>Reglas propias de esta tabla</h3>
   <ul class="spec">
     <li>No se puede borrar un tipo usado por averías: comprobarlo con uso_tipos_averia() y avisar.</li>
-    <li>Ampliación (tabla sencilla): búsqueda, ordenar por columna, paginación y exportar a CSV.</li>
   </ul>
 </div>
 </div>

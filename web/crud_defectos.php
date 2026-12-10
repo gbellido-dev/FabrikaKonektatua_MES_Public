@@ -22,7 +22,6 @@
 // REGLAS PROPIAS DE ESTA TABLA
 //   - El defecto "Ninguno" (id 1) no se puede borrar ni renombrar.
 //   - No se puede borrar un defecto usado por piezas: comprobarlo con uso_defectos() y avisar.
-//   - Ampliación (tabla sencilla): búsqueda por nombre, ordenar por columna y exportar a CSV.
 //
 // REQUISITOS COMUNES (ver README): consultas preparadas, escape con e(),
 // validación en el servidor, modificaciones solo por POST, confirmación
@@ -86,7 +85,6 @@ render_header('datos', 'Defectos');
   <ul class="spec">
     <li>El defecto "Ninguno" (id 1) no se puede borrar ni renombrar.</li>
     <li>No se puede borrar un defecto usado por piezas: comprobarlo con uso_defectos() y avisar.</li>
-    <li>Ampliación (tabla sencilla): búsqueda por nombre, ordenar por columna y exportar a CSV.</li>
   </ul>
 </div>
 </div>
