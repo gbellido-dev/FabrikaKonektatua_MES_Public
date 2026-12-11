@@ -1,6 +1,6 @@
 <?php
 // ============================================================
-// GRUPO 4 · CRUD de la tabla `kpis_turno`  (crud_kpis_turno.php)
+// GRUPO 8 · CRUD de la tabla `kpis_turno`  (crud_kpis_turno.php)
 // ------------------------------------------------------------
 // Este fichero ya está dado de alta en el menú (página "Datos")
 // y en los permisos (ROLES y CRUDS en includes/auth.php).
@@ -59,13 +59,13 @@ $filas = [];
 // ---- 3. Pintar la página ----
 render_header('datos', 'KPIs por turno');
 ?>
-<h2>KPIs por turno <span class="sub">· tabla <code>kpis_turno</code> · Grupo 4</span></h2>
+<h2>KPIs por turno <span class="sub">· tabla <code>kpis_turno</code> · Grupo 8</span></h2>
 
 <?php foreach ($errores as $err): ?><div class="msg bad"><?= e($err) ?></div><?php endforeach; ?>
 <?php if ($mensaje): ?><div class="msg ok"><?= e($mensaje) ?></div><?php endif; ?>
 
 <div class="card todo">
-  <h3>Pendiente de desarrollar · Grupo 4</h3>
+  <h3>Pendiente de desarrollar · Grupo 8</h3>
   <p>Esta página es el <b>CRUD de la tabla <code>kpis_turno</code></b>. Tenéis que programar en <code>crud_kpis_turno.php</code>
   el listado, el alta, la edición y la baja de sus registros. Cuando lo tengáis hecho, sustituid esta nota por vuestro CRUD.</p>
 </div>

@@ -33,16 +33,16 @@ const PAGES = [
 // Páginas CRUD (una por tabla y grupo). Se acceden desde la página "Datos".
 // clave => [etiqueta, tabla, grupo]
 const CRUDS = [
-    'crud_piezas'       => ['Piezas',          'piezas',       1],
-    'crud_averias'      => ['Averías',         'averias',      2],
+    'crud_eventos'      => ['Eventos',         'eventos',      1],
+    'crud_equipos'      => ['Equipos',         'equipos',      2],
     'crud_coladas'      => ['Coladas',         'coladas',      3],
-    'crud_kpis_turno'   => ['KPIs por turno',  'kpis_turno',   4],
-    'crud_eventos'      => ['Eventos',         'eventos',      5],
-    'crud_equipos'      => ['Equipos',         'equipos',      6],
-    'crud_usuarios'     => ['Usuarios',        'usuarios',     7],
-    'crud_defectos'     => ['Defectos',        'defectos',     8],
+    'crud_defectos'     => ['Defectos',        'defectos',     4],
+    'crud_piezas'       => ['Piezas',          'piezas',       5],
+    'crud_zonas'        => ['Zonas',           'zonas',        6],
+    'crud_averias'      => ['Averías',         'averias',      7],
+    'crud_kpis_turno'   => ['KPIs por turno',  'kpis_turno',   8],
     'crud_tipos_averia' => ['Tipos de avería', 'tipos_averia', 9],
-    'crud_zonas'        => ['Zonas',           'zonas',       10],
+    'crud_usuarios'     => ['Usuarios',        'usuarios',    10],
 ];
 
 function current_user(): ?array {

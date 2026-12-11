@@ -1,6 +1,6 @@
 <?php
 // ============================================================
-// GRUPO 6 · CRUD de la tabla `equipos`  (crud_equipos.php)
+// GRUPO 2 · CRUD de la tabla `equipos`  (crud_equipos.php)
 // ------------------------------------------------------------
 // Este fichero ya está dado de alta en el menú (página "Datos")
 // y en los permisos (ROLES y CRUDS en includes/auth.php).
@@ -54,13 +54,13 @@ $filas = [];
 // ---- 3. Pintar la página ----
 render_header('datos', 'Equipos');
 ?>
-<h2>Equipos <span class="sub">· tabla <code>equipos</code> · Grupo 6</span></h2>
+<h2>Equipos <span class="sub">· tabla <code>equipos</code> · Grupo 2</span></h2>
 
 <?php foreach ($errores as $err): ?><div class="msg bad"><?= e($err) ?></div><?php endforeach; ?>
 <?php if ($mensaje): ?><div class="msg ok"><?= e($mensaje) ?></div><?php endif; ?>
 
 <div class="card todo">
-  <h3>Pendiente de desarrollar · Grupo 6</h3>
+  <h3>Pendiente de desarrollar · Grupo 2</h3>
   <p>Esta página es el <b>CRUD de la tabla <code>equipos</code></b>. Tenéis que programar en <code>crud_equipos.php</code>
   el listado, el alta, la edición y la baja de sus registros. Cuando lo tengáis hecho, sustituid esta nota por vuestro CRUD.</p>
 </div>

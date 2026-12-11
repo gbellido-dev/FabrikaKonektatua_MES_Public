@@ -117,16 +117,16 @@ Cada grupo completa **un único fichero**, que ya existe y ya está enganchado a
 
 | Grupo | Fichero | Tabla | Roles con acceso |
 |---|---|---|---|
-| 1 | `crud_piezas.php` | piezas | operario, calidad, admin |
-| 2 | `crud_averias.php` | averias | operario, mantenimiento, admin |
+| 1 | `crud_eventos.php` | eventos | operario, mantenimiento, admin |
+| 2 | `crud_equipos.php` | equipos | mantenimiento, admin |
 | 3 | `crud_coladas.php` | coladas | operario, responsable, admin |
-| 4 | `crud_kpis_turno.php` | kpis_turno | responsable, admin |
-| 5 | `crud_eventos.php` | eventos | operario, mantenimiento, admin |
-| 6 | `crud_equipos.php` | equipos | mantenimiento, admin |
-| 7 | `crud_usuarios.php` | usuarios | admin |
-| 8 | `crud_defectos.php` | defectos | calidad, admin |
+| 4 | `crud_defectos.php` | defectos | calidad, admin |
+| 5 | `crud_piezas.php` | piezas | operario, calidad, admin |
+| 6 | `crud_zonas.php` | zonas | admin |
+| 7 | `crud_averias.php` | averias | operario, mantenimiento, admin |
+| 8 | `crud_kpis_turno.php` | kpis_turno | responsable, admin |
 | 9 | `crud_tipos_averia.php` | tipos_averia | mantenimiento, admin |
-| 10 | `crud_zonas.php` | zonas | admin |
+| 10 | `crud_usuarios.php` | usuarios | admin |
 
 Al principio de cada fichero están **sus especificaciones**: campos y tipos, validaciones, desplegables
 de las claves foráneas, quién puede modificar y reglas propias de la tabla.

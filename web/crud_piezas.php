@@ -1,6 +1,6 @@
 <?php
 // ============================================================
-// GRUPO 1 · CRUD de la tabla `piezas`  (crud_piezas.php)
+// GRUPO 5 · CRUD de la tabla `piezas`  (crud_piezas.php)
 // ------------------------------------------------------------
 // Este fichero ya está dado de alta en el menú (página "Datos")
 // y en los permisos (ROLES y CRUDS en includes/auth.php).
@@ -67,13 +67,13 @@ $filas = [];
 // ---- 3. Pintar la página ----
 render_header('datos', 'Piezas');
 ?>
-<h2>Piezas <span class="sub">· tabla <code>piezas</code> · Grupo 1</span></h2>
+<h2>Piezas <span class="sub">· tabla <code>piezas</code> · Grupo 5</span></h2>
 
 <?php foreach ($errores as $err): ?><div class="msg bad"><?= e($err) ?></div><?php endforeach; ?>
 <?php if ($mensaje): ?><div class="msg ok"><?= e($mensaje) ?></div><?php endif; ?>
 
 <div class="card todo">
-  <h3>Pendiente de desarrollar · Grupo 1</h3>
+  <h3>Pendiente de desarrollar · Grupo 5</h3>
   <p>Esta página es el <b>CRUD de la tabla <code>piezas</code></b>. Tenéis que programar en <code>crud_piezas.php</code>
   el listado, el alta, la edición y la baja de sus registros. Cuando lo tengáis hecho, sustituid esta nota por vuestro CRUD.</p>
 </div>
